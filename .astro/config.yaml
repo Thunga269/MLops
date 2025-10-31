@@ -1,0 +1,7 @@
+project:
+    name: airflow
+dev:
+  services:
+    airflow:
+      ports:
+        - "8081:8080"
